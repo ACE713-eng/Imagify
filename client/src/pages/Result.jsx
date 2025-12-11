@@ -16,6 +16,8 @@ const Result = () => {
   
 
   const generateImage = async (prompt)=>{
+    console.log("Token being sent =", token);
+
           try {
               const {data} = await axios.post(backendURL + '/api/image/generate', {prompt}, {headers : {token}})
   

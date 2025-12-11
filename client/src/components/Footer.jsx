@@ -17,12 +17,12 @@ const Footer = () => {
       />
 
       <p className="text-sm text-gray-600 text-center sm:text-left flex-1 border-t sm:border-t-0 sm:border-l border-gray-400 pt-2 sm:pt-0 sm:pl-4">
-        © {new Date().getFullYear()} shivankt66 | All Rights Reserved.
+        © {new Date().getFullYear()}developer rights | All Rights Reserved.
       </p>
 
       <div className="flex gap-4">
         <a
-          href="https://github.com/shivankt66"
+          href="https://github.com/ACE713-eng"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -34,7 +34,7 @@ const Footer = () => {
           />
         </a>
         <a
-          href="https://www.linkedin.com/in/shivank-tyagi-916216247/"
+          href=""
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -46,7 +46,7 @@ const Footer = () => {
           />
         </a>
 
-        <a href="mailto:shivankt66@gmail.com">
+        <a href="mailto:nihitsharma555@gmail.com">
           <img
             src="https://www.svgrepo.com/show/223047/gmail.svg"
             width={30}
